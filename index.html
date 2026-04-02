@@ -1,0 +1,2025 @@
+<!-- Design System -->
+<html class="dark">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glow-cyan {
+            text-shadow: 0 0 10px rgba(143, 245, 255, 0.5);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+    <nav
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+        <div class="text-2xl font-bold tracking-tighter text-cyan-400 font-['Space_Grotesk']">NEON_MONOLITH</div>
+        <div class="hidden md:flex items-center space-x-8 font-['Space_Grotesk'] tracking-tight">
+            <a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 transition-all duration-300" href="#">Catalog</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">New Arrivals</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">Support</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <div class="hidden lg:flex items-center bg-surface-container-lowest border-b border-outline/50 px-3 py-1">
+                <span class="material-symbols-outlined text-outline text-sm">search</span>
+                <input
+                    class="bg-transparent border-none focus:ring-0 text-[10px] tracking-widest uppercase text-on-surface-variant w-40"
+                    placeholder="PRECISION SEARCH" type="text" />
+            </div>
+            <div class="flex items-center gap-4 text-cyan-400">
+                <button class="transition-all duration-150 active:scale-95 hover:glow-cyan">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                </button>
+                <button class="transition-all duration-150 active:scale-95 hover:glow-cyan">
+                    <span class="material-symbols-outlined">account_circle</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="relative min-h-[921px] flex items-center px-12 overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+                <img class="w-full h-full object-cover object-right opacity-50"
+                    data-alt="Ultra high-definition macro shot of a sleek titanium smartphone body with glowing edges and atmospheric blue rim lighting on dark background"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIeWUQRvejrI3lhKbTyA2q3i_ipmxdwV0RtaudxvufcZDxPsd8f2qDMo9jziLZgklmX8k_QzKmc7KcAtsyl1lbrObtIng3xVq7JPtamVlllNl1tgCTnPmMboDXHitZ-CSS5hkAgF5Qeo5wlC40HRk1A5TxWopish93_YYHWE8EAvmo4t-PlaKK6lLC9fEqWrj3ObeuzWBtqd6mWfKjs4ekPuNKtrMboOeBpVEyRWlp2uVtbBFE-XYkbbi3SeLVs8odxttj56XEimIq" />
+            </div>
+            <div class="relative z-10 max-w-4xl space-y-8">
+                <div class="space-y-2">
+                    <span class="text-secondary font-label uppercase tracking-[0.3em] text-xs">The New Benchmark</span>
+                    <h1 class="font-headline text-7xl lg:text-9xl font-bold tracking-tighter leading-none">
+                        MONOLITH <br /> <span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-dim">ULTRA
+                            PRO</span>
+                    </h1>
+                </div>
+                <p class="text-on-surface-variant text-xl max-w-xl font-light leading-relaxed">
+                    Not just a smartphone. A titanium-forged gateway to the future. Engineered with the first 2nm
+                    photonic architecture.
+                </p>
+                <div class="flex gap-6 items-center">
+                    <button
+                        class="px-10 py-4 rounded-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold tracking-tight hover:brightness-110 transition-all">
+                        ACQUIRE NOW
+                    </button>
+                    <button
+                        class="px-10 py-4 rounded-full border border-primary/30 text-primary font-bold tracking-tight hover:bg-primary/5 transition-all">
+                        TECHNICAL SPECS
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Categories: Asymmetric Bento Grid -->
+        <section class="px-12 mt-24">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+                <div
+                    class="md:col-span-8 group relative overflow-hidden bg-surface-container-high rounded-sm p-12 flex flex-col justify-end">
+                    <img class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-40 transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Sleek modern iOS interface floating in a dark minimalist space with purple and cyan neon highlights"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1ewukY0GI34DG68xuLqfl9o2MQYP1UjEaS-CcDEikbxqc1_3yoowJgV7ZHHOwr8XyFcqsQwrhCF1APfXupSnDt_3h8Rhp8ZKScErcysTzo2iEHjHZ0t5-K94UK9kdIrc9-d7rl54FjI7YnXiZGIVya3Hlfe-WaFQJ7lAYwEYR44fbLjPTwdKWmE7SSmhZldAjHXjE-Pa7-XvfDDGYvqXJd84CzpLit-KcKtRGJg_O9N1KDLM8Cz6NbDP2vJHwVbG3seZd6cPzQdNS" />
+                    <div class="relative z-10">
+                        <h3 class="font-headline text-5xl font-bold mb-4">iOS ECOSYSTEM</h3>
+                        <p class="text-on-surface-variant max-w-md mb-6">Experience the seamless integration of privacy
+                            and performance.</p>
+                        <a class="inline-flex items-center gap-2 text-primary tracking-widest text-xs font-bold uppercase group"
+                            href="#">
+                            Explore Collection <span
+                                class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="md:col-span-4 space-y-6">
+                    <div
+                        class="h-1/2 group relative overflow-hidden bg-surface-container-high rounded-sm p-8 flex flex-col justify-end">
+                        <img class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-30 group-hover:opacity-50 transition-opacity"
+                            data-alt="Top view of an Android flagship phone screen displaying vibrant liquid abstract wallpapers in purple and blue"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRb3NhHPgI3RrFFZkHUHcLOocAMyZMqQ6MQDPDaUdK7hTcq3AswMICplLcMx18GIdbARCaJNP3OHgPK-94FcvUQf8OzNDY2IEy8X8yJah0tH_VB04pPFDrC4bxI6h35p4B4bzkqaQ6cGL-FfMZutHrOcZCoM7co9-sCADDaqYjz8xfsi97QrH_qzPMZojAAFE-wd8tHBpRcRC7e_o7YoIFLJ196c5AfqD2kw_mUrfZydCvkrBVca46opjNH3n9eiu3aamGocpBXp1n" />
+                        <h4 class="font-headline text-3xl font-bold">ANDROID</h4>
+                        <a class="text-secondary text-xs font-bold uppercase tracking-widest mt-2" href="#">Open
+                            Standards</a>
+                    </div>
+                    <div
+                        class="h-1/2 group relative overflow-hidden bg-surface-container-high rounded-sm p-8 flex flex-col justify-end">
+                        <img class="absolute inset-0 w-full h-full object-cover opacity-20 group-hover:scale-105 transition-transform"
+                            data-alt="Professional wireless studio headphones on a dark metallic surface with precision lighting highlights"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAburT_folJo-DdtNpqFDbcxqD3TiLYd1L7jLTQoswAtK7iSNxOJ318sOU6LUUaAomur2LL83wpWzlSnBNvlVy0ZiEsw8gTWJHblr7UfGhTAehkHjJpSmHQkCNHu8YC0nzvwKXSxS4m0B_ewrRNQ3T-4tfyJ9-8UiLl74xJhmJ8Pcx79KYjEUK194KZdyNVk9GeTR0eyDuR8rSVpsetsMmp4_8MGpWUzVq4F5IjOUk2rVVXYDODdeO46C6RZtdkRpnGEHMxZGo9wnwG" />
+                        <h4 class="font-headline text-3xl font-bold">ESSENTIALS</h4>
+                        <a class="text-primary text-xs font-bold uppercase tracking-widest mt-2" href="#">Audio &amp;
+                            Wearables</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Best Sellers -->
+        <section class="px-12 mt-24">
+            <div class="flex justify-between items-end mb-12">
+                <div class="space-y-2">
+                    <span class="text-primary-dim font-label text-xs uppercase tracking-widest">Global Ranking</span>
+                    <h2 class="font-headline text-5xl font-bold tracking-tight">BEST SELLERS</h2>
+                </div>
+                <div class="h-px flex-1 mx-12 bg-outline-variant/30 hidden md:block"></div>
+                <button
+                    class="text-on-surface-variant hover:text-primary transition-colors font-bold uppercase text-xs tracking-widest">View
+                    All Units</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-surface-container-high p-1 relative group overflow-visible">
+                    <div class="relative bg-surface-container-low aspect-[4/5] p-8 overflow-hidden">
+                        <img class="w-full h-full object-contain -translate-y-4 group-hover:-translate-y-8 transition-transform duration-500"
+                            data-alt="Close up of a premium smartphone with three large camera lenses on a dark matte gray body"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBy9L0NIl1t8ZR5i3uAJbFYGQ5zbzeMZMIE5XfvBWnnnbXZ9rmJeYzEmjiFVxoHSVqA91caT7XUkJ1qgVEKLKYzwnxX2t1tLdzbwjByiVCGcsoZFH4duHzUIj7cihaOBS5LXdgiFUFUle222rPQ76EJIt1KJbbef3yK_2EZ_2_PzVSZLraHdf9InrMzRW0fUChOlB69C-vrZatNjmlkNHlK30D_vA4ZTBmmcOx3p1bfXzp28xb8VDw5-U83UlgqxGQ3Ns4PxDIieuw" />
+                        <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                            <span
+                                class="px-2 py-1 bg-secondary text-on-secondary text-[8px] font-black uppercase tracking-tighter">Pro
+                                Model</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <h3 class="font-headline text-xl font-bold">Titanium G1</h3>
+                            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tighter">1TB Storage
+                                / 12GB RAM</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-headline font-medium">$1,299.00</span>
+                            <button
+                                class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+                                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="bg-surface-container-high p-1 relative group overflow-visible">
+                    <div class="relative bg-surface-container-low aspect-[4/5] p-8 overflow-hidden">
+                        <img class="w-full h-full object-contain -translate-y-4 group-hover:-translate-y-8 transition-transform duration-500"
+                            data-alt="High-end foldable smartphone partially opened showing a vibrant AMOLED screen display with deep blacks"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHCJIbHCIrZSvxcNePZt33BB9eSfQh8yf3-HkaiweWP0nLBA-wZdCYz98VntOq9snbpVQmc0DAT6ISQO5dnySt2iri_xADFp11OgNFVyGjpLNbxJy1o6ktdltnPPrCWWIdoAlte7wDvfFjow1rjag8kDoS6k_1zP6G4WLyL8eRRFVMljSpW928Dcp0QLN3T-7CQV2dwTLp16XB9IeUQVFAwKEV9JDsOgrzx7UyDQXlrpdmDashB9oQDDpP1-USt1o8gsstJTlChs0-" />
+                        <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                            <span
+                                class="px-2 py-1 bg-primary-container text-on-primary-container text-[8px] font-black uppercase tracking-tighter">New
+                                Arrival</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <h3 class="font-headline text-xl font-bold">Fold Horizon</h3>
+                            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tighter">Snapdragon
+                                8 Gen 3</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-headline font-medium">$1,799.00</span>
+                            <button
+                                class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+                                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="bg-surface-container-high p-1 relative group overflow-visible">
+                    <div class="relative bg-surface-container-low aspect-[4/5] p-8 overflow-hidden">
+                        <img class="w-full h-full object-contain -translate-y-4 group-hover:-translate-y-8 transition-transform duration-500"
+                            data-alt="Minimalist smartphone design with a thin bezel-less display showing a landscape wallpaper"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA74qxXq3XMoAVtawrbLYPDVuXBJE4kM-bQxFh7lsdYj1QMTkDOwBPNbg0BpAiEYT46dLaTUsKG_vdDJe-Jl2cpeKzEPfTvjdqknPBEyrUyqLV6x2jDbdF12nYnowGZrtUBONlbw9pLqMYgMmBDnWDstR_FjzdJjrdIJQHT1BI9rm1X54mA3lVLyOC6_nb9mbGH0GA95GuTco_kgydIfxqEqPIh9CpYxxyAYVrFcNJSNQQnzYrQmkp3hbPY-ZBNwHRcrgyo3gNbKOgO" />
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <h3 class="font-headline text-xl font-bold">Zenith Core</h3>
+                            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tighter">Eco-Carbon
+                                Finish</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-headline font-medium">$849.00</span>
+                            <button
+                                class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+                                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="bg-surface-container-high p-1 relative group overflow-visible">
+                    <div class="relative bg-surface-container-low aspect-[4/5] p-8 overflow-hidden">
+                        <img class="w-full h-full object-contain -translate-y-4 group-hover:-translate-y-8 transition-transform duration-500"
+                            data-alt="Compact modern smartphone with rounded corners and a vibrant blue metallic finish"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB16QacADhV-_uLW2slqjbNfrZBQKf0IKEJtDeAgYYYj5MZJT6M7roQ1W6e_Z4-i05THWvt-TqW50yZqa2r68SHLwUvh-JKIrFH7ljlvKGVl61AM8SuGqH0V1Czc0V5aMIAG2A90ZA28d9UVgDZw7gSccxhaOj-nRq8a8UggJ-jV6GR5RlOhPSf_3CGz4Qe_zlRH336ZT0kMIartD-2Njj5hLlCWybEqTukoEFQWCskaAFCSz8hUQbSY4IQzTBsZyV00748sFmRY7so" />
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div>
+                            <h3 class="font-headline text-xl font-bold">Mini Prime</h3>
+                            <p class="text-on-surface-variant text-sm font-label uppercase tracking-tighter">Compact
+                                Performance</p>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xl font-headline font-medium">$699.00</span>
+                            <button
+                                class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">
+                                <span class="material-symbols-outlined text-sm">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Promotional Banner -->
+        <section class="px-12 mt-24">
+            <div class="relative bg-surface-container-highest rounded-sm overflow-hidden p-16">
+                <div class="absolute right-0 top-0 w-1/2 h-full opacity-30 md:opacity-100">
+                    <img class="w-full h-full object-cover mix-blend-screen"
+                        data-alt="Abstract visualization of data recycling and trade-in concept with glowing digital circuits and circular arrows"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5Q_dbMY2npqizbMrB8x9tLO0C3qJmXknTdP84-M8ASemyxL_jN0ppP6uQiGPEkUcNXfffpa_BpFf3A3o_cQoHE-zrdN4j5Fb3wPYbbHTicg7CxzNSUvXR9UJSoUT97iKSZZRrta6zsSjieP23jDbwOp1FW2WXu3a9u-RRqaHCtUU0w2_f4mZkwWNvyeUysmtrTAi15MK8WEE2aGhrNP8WrYfqeaIsjo0JLOX_GlW6t0yhIGkU20YnRviqa4Gjp864XnWsK4v0NSMv" />
+                </div>
+                <div class="relative z-10 max-w-2xl space-y-6">
+                    <div
+                        class="inline-block border border-secondary px-3 py-1 text-secondary text-[10px] tracking-[0.4em] font-black uppercase">
+                        Limited Protocol</div>
+                    <h2 class="font-headline text-5xl lg:text-7xl font-bold tracking-tighter">EVOLVE YOUR HARDWARE</h2>
+                    <p class="text-on-surface-variant text-lg">Trade in your current device and receive up to <span
+                            class="text-primary font-bold">$850</span> in instant credit toward the Monolith series.
+                        Future-proof your digital life.</p>
+                    <button
+                        class="group flex items-center gap-4 bg-secondary text-on-secondary px-8 py-4 font-black uppercase tracking-widest text-xs">
+                        Begin Evaluation
+                        <span
+                            class="material-symbols-outlined group-hover:rotate-45 transition-transform">north_east</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Specification Highlights (Custom Component) -->
+        <section class="px-12 mt-24 grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-surface-variant p-8 rounded-sm space-y-2">
+                <span class="material-symbols-outlined text-primary mb-4">bolt</span>
+                <h4 class="font-headline text-xl font-bold">2.4ms</h4>
+                <p class="text-on-surface-variant text-[10px] uppercase tracking-widest">Network Latency</p>
+            </div>
+            <div class="bg-surface-variant p-8 rounded-sm space-y-2">
+                <span class="material-symbols-outlined text-secondary mb-4">photo_camera</span>
+                <h4 class="font-headline text-xl font-bold">200MP</h4>
+                <p class="text-on-surface-variant text-[10px] uppercase tracking-widest">Photonic Sensor</p>
+            </div>
+            <div class="bg-surface-variant p-8 rounded-sm space-y-2">
+                <span class="material-symbols-outlined text-primary mb-4">battery_charging_full</span>
+                <h4 class="font-headline text-xl font-bold">72HR</h4>
+                <p class="text-on-surface-variant text-[10px] uppercase tracking-widest">Runtime Reserve</p>
+            </div>
+            <div class="bg-surface-variant p-8 rounded-sm space-y-2">
+                <span class="material-symbols-outlined text-secondary mb-4">security</span>
+                <h4 class="font-headline text-xl font-bold">BIO-ID</h4>
+                <p class="text-on-surface-variant text-[10px] uppercase tracking-widest">Neural Lock</p>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+        <div class="space-y-6">
+            <div class="text-lg font-black text-slate-200 tracking-tighter">NEON MONOLITH.</div>
+            <p class="text-slate-500 max-w-sm text-xs leading-relaxed uppercase tracking-wider">Precision instruments
+                for the digital age. Designed in orbit. Assembled for the elite.</p>
+            <div class="text-[10px] font-['Inter'] uppercase tracking-widest text-slate-500">
+                © 2024 NEON MONOLITH. PRECISION INSTRUMENTS.
+            </div>
+        </div>
+        <div class="grid grid-cols-2 gap-8">
+            <div class="flex flex-col space-y-4">
+                <h5 class="text-slate-200 font-bold text-xs uppercase tracking-[0.2em] mb-2">Legal</h5>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Terms of Service</a>
+            </div>
+            <div class="flex flex-col space-y-4">
+                <h5 class="text-slate-200 font-bold text-xs uppercase tracking-[0.2em] mb-2">Impact</h5>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Compliance</a>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Sustainability</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!-- Landing Page - Inicio -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glow-cyan:hover {
+            box-shadow: 0 0 15px rgba(143, 245, 255, 0.4);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface selection:bg-primary/30">
+    <!-- Top Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+        <div class="text-2xl font-bold tracking-tighter text-cyan-400 font-headline">
+            NEON_MONOLITH
+        </div>
+        <div class="hidden md:flex gap-12 items-center font-headline tracking-tight">
+            <a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 transition-all duration-300" href="#">Catalog</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">New Arrivals</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">Support</a>
+        </div>
+        <div class="flex items-center gap-6">
+            <button class="text-cyan-400 transition-all duration-300 hover:scale-95">
+                <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+            </button>
+            <button class="text-cyan-400 transition-all duration-300 hover:scale-95">
+                <span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+            </button>
+        </div>
+    </nav>
+    <main class="pt-32 pb-24 px-12 max-w-[1600px] mx-auto grid grid-cols-12 gap-12">
+        <!-- Sidebar Filters -->
+        <aside class="col-span-12 md:col-span-3 space-y-12">
+            <div>
+                <h2 class="font-headline text-2xl font-bold tracking-tight mb-8 text-primary uppercase">Filters</h2>
+                <div class="space-y-10">
+                    <!-- Brand Section -->
+                    <section>
+                        <h3
+                            class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">
+                            Brand</h3>
+                        <div class="flex flex-col gap-3">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary"
+                                    type="checkbox" />
+                                <span
+                                    class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Apple</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary"
+                                    type="checkbox" />
+                                <span
+                                    class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Samsung</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary"
+                                    type="checkbox" />
+                                <span
+                                    class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Google</span>
+                            </label>
+                        </div>
+                    </section>
+                    <!-- Price Range -->
+                    <section>
+                        <h3
+                            class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">
+                            Price Range</h3>
+                        <div class="space-y-4">
+                            <input
+                                class="w-full accent-primary bg-surface-container-high rounded-full h-1 appearance-none cursor-pointer"
+                                type="range" />
+                            <div class="flex justify-between text-[10px] font-black font-headline text-outline">
+                                <span>$0</span>
+                                <span>$2500+</span>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Storage -->
+                    <section>
+                        <h3
+                            class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">
+                            Storage Capacity</h3>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button
+                                class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">128GB</button>
+                            <button
+                                class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">256GB</button>
+                            <button
+                                class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">512GB</button>
+                            <button
+                                class="px-4 py-2 border border-primary/30 text-[10px] font-black uppercase tracking-tighter text-primary hover:bg-primary hover:text-on-primary transition-all">1TB</button>
+                        </div>
+                    </section>
+                    <!-- Colors -->
+                    <section>
+                        <h3
+                            class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">
+                            Color Palette</h3>
+                        <div class="flex gap-3">
+                            <button class="w-6 h-6 rounded-full bg-slate-900 border border-white/20"
+                                title="Space Gray"></button>
+                            <button class="w-6 h-6 rounded-full bg-zinc-200 border border-black/10"
+                                title="Silver"></button>
+                            <button class="w-6 h-6 rounded-full bg-indigo-900 border border-white/10"
+                                title="Deep Sea"></button>
+                            <button class="w-6 h-6 rounded-full bg-rose-200 border border-black/10"
+                                title="Titanium Gold"></button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </aside>
+        <!-- Product Grid -->
+        <div class="col-span-12 md:col-span-9">
+            <header class="flex justify-between items-end mb-16">
+                <div>
+                    <span class="font-headline text-xs font-black tracking-[0.3em] text-secondary uppercase">Precision
+                        Catalog</span>
+                    <h1 class="text-5xl font-headline font-bold tracking-tighter text-on-surface mt-2">Available
+                        Instruments</h1>
+                </div>
+                <div class="text-right">
+                    <span class="font-headline text-[10px] font-black text-outline uppercase tracking-widest">Showing 8
+                        of 42</span>
+                </div>
+            </header>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-y-24">
+                <!-- Product Card 1 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Modern sleek black smartphone with reflective glass screen floating in a dark studio setting with neon cyan backlighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMOSSusLtWfkksn_Ro0SwBxNYYBu71KrvnipTdeoyU2OTl0RE8VaQUI69DY3u5EwV_tbGhUY_178eUPVsGj5jtx-L96eQ3OiRsk2-TzVPoRGuFqpdYzxCAyr5m0WHARzdrGBKC2aefhhQDHshHcUKkmknT_1VdWjc64j6hGDkeVD6a7tBX8lXUIqZP9unaoi3ne5v0tt6zCQUS9NeOTF13OWGgOMvOX3CedwmWMD5U8apyYrMtoOdl337tpdJN8uWnidGqm4FbgtlR" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+                        <h3
+                            class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-primary transition-colors">
+                            iPhone 15 Pro Max</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Titanium construction with advanced
+                            triple-lens optical array.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$1,199.00</span>
+                            <button
+                                class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105 active:scale-95">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 2 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Silver flagship smartphone showing camera modules, elegant metallic finish with soft ambient purple lighting effects"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3flYpDv1HERcrdiXbDhD4JgKhb7SOsKzgW0f4gi6QJzED0NxXCpHi7XqbZwXLoe0Nk0ndDAEOp5RjO8TxZFxybBq-iZUeDYwzd69N9nN4IiQe4gyQ5rKiTd_l_mFXoExQ88zi0hhENKsqOXQncASO5Car-m2pJYF38kcIfPzS0hKaRjxWANjynlwZEqdGZpbYLbzcMZacxQizLEgToszHg0-pMHYFr_qcglA81Io5ZDOdevUQ5EJMHEmSuclX-ruPutE4Y4B3gfLj" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+                        <h3
+                            class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-secondary transition-colors">
+                            Galaxy S24 Ultra</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Integrated AI processing with 200MP
+                            main sensor precision.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$1,299.00</span>
+                            <button
+                                class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 3 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Professional grade smartphone with clean industrial design, matte black finish against a dark navy background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2QPl2nVAGCHY1yrIaLiqSMfWULjOFepooZOAiyxLlN6ETRQVdTZYUNE2hhr2z4KE_Edc8r-pLy1UPrYBuAT-gRypB808QpQ-rllMOSrdeOO4SbVf45wt615NMKDu7CC-fx7VwMdG1yK5zhsSSqFgsbKAZDrbMXmWyLYJtEoH1yvCHu9QrAlf-N0hZSIoUgFL7u0WeVLOPmW_G8uIn_SiZ0ezxREys6ku5wCG_Q-kaO8OlMkLPrd0yS3e51NseorcNCxASj8KD5Q1g" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Google</span>
+                        <h3
+                            class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-primary transition-colors">
+                            Pixel 8 Pro</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Neural network imaging with Tensor
+                            G3 architecture.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$999.00</span>
+                            <button
+                                class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 4 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Luxury gold smartphone resting on dark slate with soft moody lighting and subtle golden highlights"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW0vgPAeCcIhq_3zrC83EzR_a8-NT_jyYH1gbS7Avx3ALy6qkcurriPX4EJ5C9i6WusWhOwpb3PXF5gd138h430AYJ4tDh9jMRgNSxnPa0AVts5hym4ONEH1cdNJCyJh9ppL30y9fS8ARQYStkZlQEYwR7lccQrwC0PcLEvKWmVmHpP7EBoa_IdWtPJvaVO9jYMCUJTnegEJmveQtNmdj5I32NpN3bdVmmYVKjtpHBU2WfHHPR2Az_83x56fTGjDLfif3e_4NrLz8Y" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+                        <h3 class="text-2xl font-headline font-bold text-on-surface mt-1">iPhone 15</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Dynamic Island interface with A16
+                            Bionic core.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$799.00</span>
+                            <button
+                                class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 5 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Slim blue smartphone with multiple lenses, reflecting deep blue light in a high-tech dark environment"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKEz2vAnDRdFR5ZjH3Vz4JCkyfXUIqvoIl-_iwWWk2-IeOrBm9Vt188AnFT3ya3BWGGN4Ijzq0BlI6maS7v--mYJ1hQaN_wUZvMCYStPhSea7AG31f477Yt4X0D-Xa5GUO8tZGjavM4dM8zPPRXsrz5sClBlS3Vs2YSeqizA46YsQ9EL4E-k3uD4arKcGun_zis1QhTlRt4AerxuWVajvo1rxfM4f77CzMf7QU4p_3YhIqO0rM1mfOGIiQAYoSp8bG4zicLnVkc2zl" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+                        <h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Galaxy Z Fold5</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Expansive folding AMOLED workspace
+                            for maximum efficiency.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$1,799.00</span>
+                            <button
+                                class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 6 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Detailed view of a smartphone back with refined texture and camera array, dramatic low-key studio lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw1LyOarRwIius-RrmvS0AiOnaCx4Isd2w9vUDW4sEv9_WiZP5Aj5MjBTZXaay1p7HqNjUb-ahzq0AOKCS_eDvu9LjhmSqy0No0pwvJ337D4_bHqE_cMAg8ySDFoDDet5G9XU450I9HKfhPAroG-oXS_fVQQIahEXtYMHi0cgkAKZB9Jndmv74qSrSQYuSljY5m3s81gMF3IpydCWXRIye4YIHlSOGSckKnldtoDptLve6A90Z7LaZIAIccQStWlBC7j1xffYhsgT6" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Google</span>
+                        <h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Pixel Fold</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">The thinnest foldable with Google's
+                            most powerful camera.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$1,799.00</span>
+                            <button
+                                class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 7 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Futuristic lavender smartphone with sleek curves and glossy finish, soft ethereal purple glows surrounding it"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuX_a49eVXkgGdSp224ZeIzHC3iF3TXJ8ARssYbT00Tcn19Y2YJPPtUhqWx-QKUN29NLjY8XZHhWF1qUYmkYOi9OJlqpChvRYJfv4Towq8VGVAOtMAM9_GFUkkjsrQN7QqxDUC8U6V_Id8NrGDelGgQvSyEq5pFDKuPBq0xwU4w3v97fZtO1jdXpNYmGWtX7u7HTEIlKv5FpDHsx6K3k3JbAmiV_N9uUMWoywQ9-jHSVan0Uy_reaGtIR6DCMTX9zIT8_frNpVCc4e" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+                        <h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Galaxy S24+</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Perfect balance of power and
+                            ergonomic design.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$999.00</span>
+                            <button
+                                class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+                <!-- Product Card 8 -->
+                <article
+                    class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+                    <div
+                        class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+                        <img alt="Premium smartphone"
+                            class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+                            data-alt="Matte white smartphone with minimalist aesthetic, clean high-tech photography with bright accent lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEcZ0hhB39YeYIQhmXueD3c9CLntwE-GG_vjXf8NsJMjnIBbF2uWgrxIwSqoi-WYImFsD6xlFoR1Lg30wkyAVePLDJjZDbOWJPy3tletVDQYXKRs7epTeIPEDcoB_RIkyjEgviN4-X57v_CgAc0-WSdkTZofIW-EEtaI5PLSgKzzO7kyxmdjCVne3iLUGFv2P0DgQnmZFvloKGE0zrlqVCu5RF2sp503XNpCBQsSaVLG6kgO3LajfZ6o7wIyMiLIfUpu9w-8UCM792" />
+                    </div>
+                    <div class="mt-48">
+                        <span
+                            class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+                        <h3 class="text-2xl font-headline font-bold text-on-surface mt-1">iPhone 15 Plus</h3>
+                        <p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Expansive 6.7-inch Super Retina XDR
+                            display.</p>
+                        <div class="flex justify-between items-center mt-6">
+                            <span class="text-xl font-headline font-bold text-on-surface">$899.00</span>
+                            <button
+                                class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View
+                                Details</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="mt-24 flex flex-col items-center gap-6">
+                <button
+                    class="group flex items-center gap-4 px-12 py-5 bg-surface-container-highest border border-white/10 hover:border-primary/50 transition-all duration-300">
+                    <span class="font-headline text-xs font-black tracking-widest uppercase">Load More
+                        Instruments</span>
+                    <span
+                        class="material-symbols-outlined text-primary group-hover:translate-y-1 transition-transform">expand_more</span>
+                </button>
+                <div class="flex gap-4">
+                    <button
+                        class="w-10 h-10 flex items-center justify-center bg-primary text-on-primary font-bold text-xs">1</button>
+                    <button
+                        class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">2</button>
+                    <button
+                        class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">3</button>
+                    <button
+                        class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">...</button>
+                    <button
+                        class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">6</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+        <div class="space-y-4">
+            <div class="text-lg font-black text-slate-200 font-headline uppercase tracking-tighter">NEON MONOLITH</div>
+            <p class="font-headline text-[10px] uppercase tracking-widest text-slate-500">© 2024 NEON MONOLITH.
+                PRECISION INSTRUMENTS.</p>
+        </div>
+        <div class="flex flex-wrap gap-8 md:justify-end">
+            <a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100"
+                href="#">Privacy Policy</a>
+            <a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100"
+                href="#">Terms of Service</a>
+            <a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100"
+                href="#">Compliance</a>
+            <a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100"
+                href="#">Sustainability</a>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!-- Catálogo de Productos -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Cart | NEON MONOLITH</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glow-cyan:hover {
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+    <!-- TopNavBar -->
+    <header
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+        <div class="text-2xl font-bold tracking-tighter text-cyan-400 font-['Space_Grotesk']">NEON_MONOLITH</div>
+        <nav class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan"
+                href="#">Catalog</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan" href="#">New
+                Arrivals</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan"
+                href="#">Support</a>
+        </nav>
+        <div class="flex items-center gap-6">
+            <button
+                class="text-cyan-400 border-b-2 border-cyan-400 pb-1 flex items-center gap-2 transition-all duration-300">
+                <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+                <span class="text-xs font-bold uppercase tracking-widest hidden sm:inline">Cart (2)</span>
+            </button>
+            <button class="text-slate-400 hover:text-cyan-200 transition-all duration-150 active:scale-95">
+                <span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-32 pb-24 px-4 md:px-12 max-w-7xl mx-auto">
+        <!-- Cart Header -->
+        <div class="mb-16">
+            <p class="text-secondary font-label text-[10px] uppercase tracking-[0.3em] mb-2">Inventory Assessment</p>
+            <h1 class="text-display-lg font-headline text-5xl md:text-6xl font-bold tracking-tighter">Your Manifest.
+            </h1>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <!-- Items Table Section -->
+            <div class="lg:col-span-8 space-y-8">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b border-outline-variant/20">
+                                <th
+                                    class="pb-6 text-on-surface-variant font-label text-[10px] uppercase tracking-widest">
+                                    Instrument Details</th>
+                                <th
+                                    class="pb-6 text-on-surface-variant font-label text-[10px] uppercase tracking-widest text-center">
+                                    Quantity</th>
+                                <th
+                                    class="pb-6 text-on-surface-variant font-label text-[10px] uppercase tracking-widest text-right">
+                                    Value</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-outline-variant/10">
+                            <!-- Product 1 -->
+                            <tr class="group">
+                                <td class="py-10 pr-4">
+                                    <div class="flex items-center gap-8">
+                                        <div
+                                            class="w-32 h-32 bg-surface-container-high overflow-hidden flex-shrink-0 relative">
+                                            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                                data-alt="Sleek modern smartphone with glowing cyan light edges on a dark reflective surface premium tech product photography"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUmpxFcrhCL0YbBSZuT-vPS9FS3AjSqYGVTzByH0CXXrEIBMm2lnpgOUqajX8I9K9lXcgUSflt7oqOxcHBcrzV8FQ9qgJFLqbbC47dyX_EddlSu4c7rcvNL54jc4z3drp07DrVwjJOCLpG88S2xPWjJ2ba48pZcWAG0pPFCJQWbXqjBGX_-Mwp5CkdqypW7s4YXLmANlJ97I8V_06l_MfT7PDOgpIr3yb1OlUhDoOJ3sW8sdDbpsWanaxtE74LhPDhx2SVj3egPqbW" />
+                                        </div>
+                                        <div>
+                                            <h3 class="text-xl font-headline font-bold text-on-surface">NEON X-1 PHANTOM
+                                            </h3>
+                                            <p class="text-on-surface-variant text-sm font-body mt-1">Obsidian Black /
+                                                1TB Precision Storage</p>
+                                            <button
+                                                class="mt-4 text-[10px] uppercase tracking-widest text-error hover:text-error-dim transition-colors flex items-center gap-1">
+                                                <span class="material-symbols-outlined text-sm"
+                                                    data-icon="delete">delete</span>
+                                                Eject from Manifest
+                                            </button>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-10 px-4">
+                                    <div class="flex items-center justify-center">
+                                        <div
+                                            class="flex items-center bg-surface-container-lowest border-b-2 border-outline/30 px-3 py-2">
+                                            <button
+                                                class="text-on-surface-variant hover:text-primary transition-colors">
+                                                <span class="material-symbols-outlined text-lg"
+                                                    data-icon="remove">remove</span>
+                                            </button>
+                                            <span class="mx-6 font-headline font-bold text-lg">01</span>
+                                            <button
+                                                class="text-on-surface-variant hover:text-primary transition-colors">
+                                                <span class="material-symbols-outlined text-lg"
+                                                    data-icon="add">add</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-10 pl-4 text-right">
+                                    <div class="text-xl font-headline font-bold text-primary">$1,299.00</div>
+                                    <div class="text-[10px] text-on-surface-variant uppercase tracking-widest mt-1">
+                                        Unit: $1,299.00</div>
+                                </td>
+                            </tr>
+                            <!-- Product 2 -->
+                            <tr class="group">
+                                <td class="py-10 pr-4">
+                                    <div class="flex items-center gap-8">
+                                        <div
+                                            class="w-32 h-32 bg-surface-container-high overflow-hidden flex-shrink-0 relative">
+                                            <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                                                data-alt="High tech tablet device displaying abstract purple UI gradients on a dark minimalist workstation background"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWanpiCifSPxRPbYCY8Ub6k0AEYlhM_w7pgrWrD2FOFtyxCww3rxynP5krfVtd926CkncmGidY6zULElwOnm_sWW7GMCxQkoz3p7FgxW2Z5MsUMHvT1sXW7YAD1N4kyk9_M5DskpWeDtxGwM-qDHngX7HkFZFD2JsNdoZjoR7fNDhJwFdsTFH_ueW2RWCXCEyZAdyM1RWojJNh1l1raBB1RyG3sNcoJYOSGFzJf8WddBEWObYF_O3yC6RIqAZhkFYtlbmoYTJ5Z44F" />
+                                        </div>
+                                        <div>
+                                            <h3 class="text-xl font-headline font-bold text-on-surface">MONOLITH TAB PRO
+                                            </h3>
+                                            <p class="text-on-surface-variant text-sm font-body mt-1">Neural Purple /
+                                                Cellular Enhanced</p>
+                                            <button
+                                                class="mt-4 text-[10px] uppercase tracking-widest text-error hover:text-error-dim transition-colors flex items-center gap-1">
+                                                <span class="material-symbols-outlined text-sm"
+                                                    data-icon="delete">delete</span>
+                                                Eject from Manifest
+                                            </button>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-10 px-4">
+                                    <div class="flex items-center justify-center">
+                                        <div
+                                            class="flex items-center bg-surface-container-lowest border-b-2 border-outline/30 px-3 py-2">
+                                            <button
+                                                class="text-on-surface-variant hover:text-primary transition-colors">
+                                                <span class="material-symbols-outlined text-lg"
+                                                    data-icon="remove">remove</span>
+                                            </button>
+                                            <span class="mx-6 font-headline font-bold text-lg">01</span>
+                                            <button
+                                                class="text-on-surface-variant hover:text-primary transition-colors">
+                                                <span class="material-symbols-outlined text-lg"
+                                                    data-icon="add">add</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-10 pl-4 text-right">
+                                    <div class="text-xl font-headline font-bold text-primary">$899.00</div>
+                                    <div class="text-[10px] text-on-surface-variant uppercase tracking-widest mt-1">
+                                        Unit: $899.00</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="pt-8">
+                    <a class="inline-flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors font-label text-xs uppercase tracking-widest"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+                        Continue Exploring Catalog
+                    </a>
+                </div>
+            </div>
+            <!-- Summary Card Section -->
+            <div class="lg:col-span-4 sticky top-32">
+                <div class="bg-surface-container-high p-8 border-l-4 border-primary shadow-2xl">
+                    <h2 class="text-2xl font-headline font-bold mb-8 flex items-center justify-between">
+                        Order Summary
+                        <span
+                            class="text-[10px] font-label text-on-surface-variant font-normal uppercase tracking-widest bg-surface-container-lowest px-2 py-1">Secure
+                            Node</span>
+                    </h2>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between font-body text-sm">
+                            <span class="text-on-surface-variant">Subtotal Value</span>
+                            <span class="text-on-surface font-medium">$2,198.00</span>
+                        </div>
+                        <div class="flex justify-between font-body text-sm">
+                            <span class="text-on-surface-variant">Global Logistics</span>
+                            <span class="text-primary font-medium">FREE</span>
+                        </div>
+                        <div class="flex justify-between font-body text-sm">
+                            <span class="text-on-surface-variant">Regional Tax Assessment</span>
+                            <span class="text-on-surface font-medium">$175.84</span>
+                        </div>
+                        <div class="pt-4 border-t border-outline-variant/20 flex justify-between items-end">
+                            <div>
+                                <span
+                                    class="text-[10px] font-label text-secondary uppercase tracking-[0.2em] block mb-1">Final
+                                    Authorization</span>
+                                <span class="text-3xl font-headline font-bold text-on-surface">$2,373.84</span>
+                            </div>
+                            <span
+                                class="text-[10px] font-label text-on-surface-variant uppercase tracking-widest mb-1">USD</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full bg-gradient-to-r from-primary to-primary-dim py-5 px-8 rounded-full text-on-primary font-headline font-black uppercase tracking-widest text-sm transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(0,222,236,0.3)] flex items-center justify-center gap-3">
+                        Proceed to Checkout
+                        <span class="material-symbols-outlined font-bold" data-icon="bolt">bolt</span>
+                    </button>
+                    <div class="mt-8 grid grid-cols-4 gap-4 opacity-40">
+                        <div
+                            class="h-8 bg-surface-container-lowest flex items-center justify-center text-[10px] font-bold">
+                            VISA</div>
+                        <div
+                            class="h-8 bg-surface-container-lowest flex items-center justify-center text-[10px] font-bold">
+                            AMEX</div>
+                        <div
+                            class="h-8 bg-surface-container-lowest flex items-center justify-center text-[10px] font-bold">
+                            APPLE</div>
+                        <div
+                            class="h-8 bg-surface-container-lowest flex items-center justify-center text-[10px] font-bold">
+                            CRYPTO</div>
+                    </div>
+                    <p
+                        class="mt-8 text-[10px] text-on-surface-variant leading-relaxed text-center font-label uppercase tracking-tighter">
+                        All transactions are encrypted via 256-bit AES protocol. <br />Precision logistics guaranteed by
+                        NEON_MONOLITH.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Technical Specs / Trust Markers Grid -->
+        <div class="mt-32 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-surface-container p-8 border-b-2 border-outline-variant/10">
+                <span class="material-symbols-outlined text-primary text-4xl mb-6"
+                    data-icon="verified_user">verified_user</span>
+                <h4 class="text-xl font-headline font-bold mb-4">Secured Protocol</h4>
+                <p class="text-on-surface-variant text-sm font-body leading-relaxed">Multi-layered encryption ensuring
+                    your financial data remains isolated from public vectors.</p>
+            </div>
+            <div class="bg-surface-container p-8 border-b-2 border-outline-variant/10">
+                <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+                    data-icon="local_shipping">local_shipping</span>
+                <h4 class="text-xl font-headline font-bold mb-4">Priority Routing</h4>
+                <p class="text-on-surface-variant text-sm font-body leading-relaxed">Logistics partners utilize advanced
+                    predictive routing for sub-48 hour hardware arrival.</p>
+            </div>
+            <div class="bg-surface-container p-8 border-b-2 border-outline-variant/10">
+                <span class="material-symbols-outlined text-primary-container text-4xl mb-6"
+                    data-icon="sync_alt">sync_alt</span>
+                <h4 class="text-xl font-headline font-bold mb-4">Unit Calibration</h4>
+                <p class="text-on-surface-variant text-sm font-body leading-relaxed">Full technical support and
+                    replacement protocols active for 24 months post-deployment.</p>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+        <div>
+            <div class="text-lg font-black text-slate-200 font-headline mb-4 uppercase tracking-widest">NEON MONOLITH
+            </div>
+            <p class="text-slate-500 font-['Inter'] uppercase tracking-widest text-[10px]">© 2024 NEON MONOLITH.
+                PRECISION INSTRUMENTS.</p>
+        </div>
+        <div class="flex flex-wrap gap-8 md:justify-end items-center">
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-opacity opacity-80 hover:opacity-100"
+                href="#">Privacy Policy</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-opacity opacity-80 hover:opacity-100"
+                href="#">Terms of Service</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-opacity opacity-80 hover:opacity-100"
+                href="#">Compliance</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-opacity opacity-80 hover:opacity-100"
+                href="#">Sustainability</a>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!-- Carrito de Compras -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glow-cyan:hover {
+            box-shadow: 0 0 20px rgba(143, 245, 255, 0.4);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .spec-grid-masonry {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+    <!-- TopNavBar from JSON -->
+    <header
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+        <div class="text-2xl font-bold tracking-tighter text-cyan-400 font-['Space_Grotesk']">NEON_MONOLITH</div>
+        <nav class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+            <a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 transition-all duration-300 hover:glow-cyan"
+                href="#">Catalog</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan" href="#">New
+                Arrivals</a>
+            <a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan"
+                href="#">Support</a>
+        </nav>
+        <div class="flex items-center gap-6">
+            <div class="hidden lg:block relative">
+                <input
+                    class="bg-surface-container-lowest border-0 border-b-2 border-outline focus:border-secondary focus:ring-0 text-xs tracking-widest px-4 py-2 w-48 transition-all"
+                    placeholder="SEARCH SYSTEM" type="text" />
+            </div>
+            <button class="text-cyan-400 scale-95 duration-150 hover:glow-cyan">
+                <span class="material-symbols-outlined">shopping_cart</span>
+            </button>
+            <button class="text-cyan-400 scale-95 duration-150 hover:glow-cyan">
+                <span class="material-symbols-outlined">account_circle</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-32 px-4 md:px-12 max-w-7xl mx-auto">
+        <!-- Hero Product Section -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+            <!-- Left: Gallery -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                <div class="relative aspect-[4/5] bg-surface-container overflow-hidden rounded-xl group">
+                    <img alt="Neon Monolith flagship device"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        data-alt="Sleek futuristic smartphone with iridescent glass back leaning against a dark obsidian surface with cyan ambient glow highlights"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuALwEZvui4rHpFa6Ub40jY0WXu8KzPbHX-yzvH6OC6GU_SzmYgp2MwpDV1bo5kNso4e8lh0OgPzIEtTlvY6qqU9MFVoQwHKwFJ2XMR8fokO_HDZs7f1YDzFyoJUO2-FQ0UmxSX3PL1sXzu8pd1VsraUFMbWqPQXzxZxCtClEy6r39TiDH-MWPMVE37XfJbJlr3mNxhU2JWJna8uygeRC53w6YzZ-PMrLWrBpXlcNK8WcjYn-Hj6OMxby8AgJ0QvTdbbxS6hNt5uz1eG" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 to-transparent pointer-events-none">
+                    </div>
+                    <div class="absolute bottom-8 left-8">
+                        <span
+                            class="bg-primary/20 backdrop-blur-md border border-primary/30 text-primary px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-bold">Titanium
+                            Core</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-4 gap-4">
+                    <button
+                        class="aspect-square bg-surface-container-high rounded border-2 border-primary overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Close up of a smartphone camera lens array with purple lens reflections"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIt72bSacqMITkM4mPXuzDvV6ZedDIyTKN5jjvR5kH_J0LoIOBG5ZyByiFOpfhTR813mRE7vjTGhfSrtdNsB6TUXRQj5MS9Fs7k2tehz6kS1VO4T7fOz_NbyxCX9zIzN3cJEMhqnjxRWgmUZisSL6mm1h53aGKS8b2_J0ng2GRvXbJ7goHB0CzV8ZQmzxN7Ecsc2wlRjnBEUwHqgygBZTVUr3pqi9wIxqer4nqfDCt9UhgbXu-RbTQJ7qBfyMHiUW381DuFX536RR3" />
+                    </button>
+                    <button
+                        class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Side profile of a thin metallic smartphone showing precision volume buttons and antennae lines"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZJChjGe-nRZQU6YOmaKM2YDRhr4GE8U7woDg5cB8Ahex1IjZPEVz45kLMbieSdxFE3kqZC6UDwo8vw_WkRg4g144Cr-7uqL1vU4bBNyI1YzYkBYaWRolDWeyAfSi3eOYgNL1soVkXq5VXxdnyB9iZ8-hLIALlC9lvDAqCWH7wWM5PyZERILFPY6nVpK82Gy-WIGBcHPGSlfGAYZR4xzuIY5Fv9hYRFMZf6HInhzQ98JrG3AsAeI0-baY88E476LINKaIJjvOs327B" />
+                    </button>
+                    <button
+                        class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Smartphone screen glowing with a vibrant abstract purple and cyan digital wallpaper"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAKzxD-LuA8ZS0K2hfNV_FHiHrE4dpXfTdO4-mVQQoiE_862ADOy6DcFq7_8V68mUoTAzUu3uV-94kPx749flY8WHUtkEHfCrMISpqikbfhzdZxODtidpENRU_WSF9P4MKGiihjQKjlW4dZ79Yh_7gCJg8aDuEmADJUKNSM1t3dA7GDBj8QwwA6qI_qliKblGr78R3RYTPuHlz513Dyj16Pj29nH7Qf3cgfsSzeVUecHyRHvsVyU5PRdxzfJ_sVCo1-hV3pInFlLSq" />
+                    </button>
+                    <button
+                        class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Bottom view of a smartphone showing a usb-c port and precision machined speaker grilles"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRgVWguMrbNCjJNWAlg232Gw9yDHrFnj8IPDYBDVntWcOqS1dAyaOj5gYAD5qH-ecCKxaiPF7Y_Wsk6JoOh3zTwBWe3HnhBCDDfBPeL814qIxDeagbHuPYozt5ztLusZ54LThy4dckmabqVKn6JGAiHRiuPvRuBS33En2nZPOYDJj3UiLDW5OO3wzkVHtBLGWj5t8bJ_OnrgpVLzPB8RoQoqXoNjiusLgoDm92IzW20EyldUc-gucQCMwctgnsR7S1foIZAREr2LFK" />
+                    </button>
+                </div>
+            </div>
+            <!-- Right: Configurator -->
+            <div class="lg:col-span-5 flex flex-col">
+                <div class="mb-2">
+                    <span class="text-secondary font-label text-xs tracking-[0.3em] uppercase">Series X-1</span>
+                </div>
+                <h1 class="font-headline text-5xl font-bold tracking-tighter text-on-surface mb-4">NEON_ULTRA_M1</h1>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="flex items-center text-primary-container">
+                        <span class="material-symbols-outlined text-sm"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-sm"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-sm"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-sm"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-sm">star_half</span>
+                    </div>
+                    <span class="text-on-surface-variant text-xs tracking-widest font-label uppercase">4.8 (2,400
+                        Nodes)</span>
+                </div>
+                <div class="text-4xl font-headline font-light tracking-tight text-on-surface mb-12">
+                    $1,299.00 <span class="text-sm text-on-surface-variant font-body">/ UNLOCKED</span>
+                </div>
+                <!-- Color Selector -->
+                <div class="mb-10">
+                    <label
+                        class="block text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant mb-4">Chassis
+                        Finish</label>
+                    <div class="flex gap-4">
+                        <button
+                            class="w-10 h-10 rounded-full bg-[#0a0a0c] border-2 border-primary ring-offset-4 ring-offset-surface ring-1 ring-primary p-1">
+                            <div class="w-full h-full rounded-full bg-surface-dim"></div>
+                        </button>
+                        <button
+                            class="w-10 h-10 rounded-full bg-[#1e2a44] border-2 border-transparent hover:border-outline-variant p-1">
+                            <div class="w-full h-full rounded-full bg-[#1e2a44]"></div>
+                        </button>
+                        <button
+                            class="w-10 h-10 rounded-full bg-[#3d1a4d] border-2 border-transparent hover:border-outline-variant p-1">
+                            <div class="w-full h-full rounded-full bg-[#3d1a4d]"></div>
+                        </button>
+                    </div>
+                </div>
+                <!-- Storage Selector -->
+                <div class="mb-12">
+                    <label
+                        class="block text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant mb-4">Neural
+                        Buffer Capacity</label>
+                    <div class="grid grid-cols-3 gap-3">
+                        <button
+                            class="py-4 border-2 border-primary text-primary font-headline font-bold text-sm bg-primary/5">256GB</button>
+                        <button
+                            class="py-4 border-2 border-outline-variant text-on-surface-variant font-headline font-medium text-sm hover:border-outline transition-colors">512GB</button>
+                        <button
+                            class="py-4 border-2 border-outline-variant text-on-surface-variant font-headline font-medium text-sm hover:border-outline transition-colors">1TB</button>
+                    </div>
+                </div>
+                <!-- CTA -->
+                <div class="mt-auto flex flex-col gap-4">
+                    <button
+                        class="w-full py-6 bg-gradient-to-r from-primary to-primary-dim text-on-primary font-headline font-black uppercase tracking-[0.2em] rounded-full shadow-[0_0_30px_rgba(0,240,255,0.2)] hover:shadow-[0_0_40px_rgba(0,240,255,0.4)] transition-all active:scale-95">
+                        Initialize Purchase
+                    </button>
+                    <button
+                        class="w-full py-4 border border-primary/30 text-primary font-label text-xs uppercase tracking-widest rounded-full hover:bg-primary/5 transition-colors">
+                        Add to Watchlist
+                    </button>
+                </div>
+                <div class="mt-8 flex items-center gap-6 text-[10px] tracking-widest text-on-surface-variant uppercase">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">local_shipping</span>
+                        Priority Drone Delivery
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">verified_user</span>
+                        2YR Quantum Warranty
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Tabbed Information Section -->
+        <section class="py-24">
+            <div class="flex gap-12 border-b border-outline-variant/30 mb-16">
+                <button
+                    class="pb-6 border-b-2 border-secondary text-secondary font-headline font-bold tracking-widest text-sm uppercase">Specifications</button>
+                <button
+                    class="pb-6 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-headline font-bold tracking-widest text-sm uppercase transition-colors">Customer
+                    Reviews</button>
+                <button
+                    class="pb-6 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-headline font-bold tracking-widest text-sm uppercase transition-colors">Environmental
+                    Impact</button>
+            </div>
+            <!-- Specs Grid (Asymmetric/Masonry feel) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Processor -->
+                <div
+                    class="md:col-span-2 bg-surface-container p-10 rounded-xl flex flex-col justify-between group hover:bg-surface-bright transition-colors border border-outline-variant/10">
+                    <div>
+                        <div class="text-primary-container mb-6">
+                            <span class="material-symbols-outlined text-4xl">memory</span>
+                        </div>
+                        <h3 class="font-headline text-3xl font-bold mb-4">A18 Bionic Quantum</h3>
+                        <p class="text-on-surface-variant leading-relaxed max-w-md">3nm architecture featuring 12-core
+                            neural engine. Designed for real-time spatial computing and high-fidelity rendering.</p>
+                    </div>
+                    <div class="mt-12 flex gap-4">
+                        <span
+                            class="bg-surface-container-high px-4 py-2 rounded-sm text-[10px] font-bold tracking-widest text-primary uppercase">3.8GHz
+                            Peak</span>
+                        <span
+                            class="bg-surface-container-high px-4 py-2 rounded-sm text-[10px] font-bold tracking-widest text-primary uppercase">Hyper-Threaded</span>
+                    </div>
+                </div>
+                <!-- RAM -->
+                <div
+                    class="bg-surface-container-high p-10 rounded-xl flex flex-col justify-center items-center text-center border border-outline-variant/10">
+                    <span class="text-[10px] uppercase tracking-[0.4em] text-on-surface-variant mb-6">Memory
+                        Matrix</span>
+                    <div class="text-6xl font-headline font-black text-secondary mb-2">16GB</div>
+                    <div class="text-xs font-label text-on-surface-variant">LPDDR5X HYPER-STREAM</div>
+                </div>
+                <!-- Camera -->
+                <div class="bg-surface-container p-10 rounded-xl border border-outline-variant/10">
+                    <div class="text-primary-container mb-6">
+                        <span class="material-symbols-outlined text-4xl">photo_camera</span>
+                    </div>
+                    <h3 class="font-headline text-2xl font-bold mb-4">Spectral Optics</h3>
+                    <ul class="space-y-4">
+                        <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                            <span class="text-xs text-on-surface-variant uppercase font-label">Main Array</span>
+                            <span class="text-sm font-headline font-bold">108MP F/1.4</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+                            <span class="text-xs text-on-surface-variant uppercase font-label">Ultra-Wide</span>
+                            <span class="text-sm font-headline font-bold">48MP 120°</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-xs text-on-surface-variant uppercase font-label">Optical Zoom</span>
+                            <span class="text-sm font-headline font-bold">10X Liquid Lens</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Battery -->
+                <div
+                    class="md:col-span-2 bg-surface-container-high p-10 rounded-xl border border-outline-variant/10 overflow-hidden relative">
+                    <div class="relative z-10">
+                        <div class="text-primary-container mb-6">
+                            <span class="material-symbols-outlined text-4xl">battery_charging_full</span>
+                        </div>
+                        <h3 class="font-headline text-3xl font-bold mb-4">Graphene Core</h3>
+                        <p class="text-on-surface-variant leading-relaxed mb-8">5,500mAh high-density cell with 120W
+                            Warp Charge. Reach 80% capacity in 14 minutes.</p>
+                        <div class="w-full bg-surface-dim h-1 rounded-full overflow-hidden">
+                            <div class="bg-primary w-4/5 h-full shadow-[0_0_10px_rgba(143,245,255,1)]"></div>
+                        </div>
+                    </div>
+                    <!-- Aesthetic Gradient Ornament -->
+                    <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-secondary/10 blur-[80px] rounded-full"></div>
+                </div>
+            </div>
+        </section>
+        <!-- Customer Review Teaser (Bento-ish) -->
+        <section class="pb-24">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="font-headline text-3xl font-bold tracking-tight mb-2">FIELD REPORTS</h2>
+                    <p class="text-on-surface-variant font-label text-xs tracking-widest uppercase">Validated User
+                        Insights</p>
+                </div>
+                <button
+                    class="text-primary text-xs font-bold tracking-widest uppercase border-b border-primary/40 pb-1">View
+                    All 2,400 Reviews</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+                    <div class="flex items-center gap-1 text-primary mb-4">
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-on-surface italic mb-6">"The build quality is unlike anything I've held. The titanium
+                        frame feels solid yet surprisingly light. The screen latency is effectively zero."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">
+                            JD</div>
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider">Julian D.</div>
+                            <div class="text-[10px] text-on-surface-variant uppercase">Verified Operative</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+                    <div class="flex items-center gap-1 text-primary mb-4">
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-on-surface italic mb-6">"Coming from the previous gen, the camera sensor upgrade is
+                        massive. Night shots look like professional studio photography. Absolute powerhouse."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">
+                            AM</div>
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider">Aria M.</div>
+                            <div class="text-[10px] text-on-surface-variant uppercase">Verified Creative</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:block p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+                    <div class="flex items-center gap-1 text-primary mb-4">
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs"
+                            style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined text-xs">star</span>
+                    </div>
+                    <p class="text-on-surface italic mb-6">"The Haptic feedback is the best in the industry. It makes
+                        the digital interface feel physical. Warp charging is a life-saver."</p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">
+                            KL</div>
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-wider">Kael L.</div>
+                            <div class="text-[10px] text-on-surface-variant uppercase">Beta Participant</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer from JSON -->
+    <footer
+        class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+        <div class="flex flex-col gap-6">
+            <div class="text-lg font-black text-slate-200 font-headline uppercase tracking-widest">NEON MONOLITH</div>
+            <p class="text-slate-500 font-['Inter'] uppercase tracking-widest text-[10px] max-w-sm leading-relaxed">
+                ENGINEERING THE FUTURE OF MOBILE ARCHITECTURE. PRECISION INSTRUMENTS FOR THE DIGITAL AGE.
+            </p>
+            <div class="text-slate-500 font-['Inter'] uppercase tracking-widest text-[10px]">
+                © 2024 NEON MONOLITH. PRECISION INSTRUMENTS.
+            </div>
+        </div>
+        <div class="flex flex-wrap gap-x-12 gap-y-4 md:justify-end items-start">
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors"
+                href="#">Privacy Policy</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors"
+                href="#">Terms of Service</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors"
+                href="#">Compliance</a>
+            <a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors"
+                href="#">Sustainability</a>
+        </div>
+    </footer>
+</body>
+
+</html>
+
+<!-- Detalle del Producto -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Checkout | NEON MONOLITH</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+        }
+
+        .glass-panel {
+            background: rgba(25, 37, 64, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 min-h-screen">
+    <!-- TopNavBar (JSON Managed) -->
+    <nav
+        class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+        <div class="text-2xl font-bold tracking-tighter text-cyan-400 font-['Space_Grotesk']">NEON_MONOLITH</div>
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="font-['Space_Grotesk'] tracking-tight text-slate-400 hover:text-cyan-200 transition-all duration-300"
+                href="#">Catalog</a>
+            <a class="font-['Space_Grotesk'] tracking-tight text-slate-400 hover:text-cyan-200 transition-all duration-300"
+                href="#">New Arrivals</a>
+            <a class="font-['Space_Grotesk'] tracking-tight text-slate-400 hover:text-cyan-200 transition-all duration-300"
+                href="#">Support</a>
+        </div>
+        <div class="flex gap-6 items-center">
+            <button class="text-cyan-400 transition-all duration-300 hover:scale-95"><span
+                    class="material-symbols-outlined">shopping_cart</span></button>
+            <button class="text-cyan-400 transition-all duration-300 hover:scale-95"><span
+                    class="material-symbols-outlined">account_circle</span></button>
+        </div>
+    </nav>
+    <main class="pt-32 pb-24 px-4 md:px-12 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
+        <!-- Left Column: Checkout Accordion -->
+        <div class="lg:col-span-7 space-y-8">
+            <h1 class="font-headline text-5xl font-bold tracking-tight mb-12">CHECKOUT</h1>
+            <!-- Step 1: Shipping -->
+            <div class="group">
+                <div class="flex items-center gap-4 mb-6">
+                    <span
+                        class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary font-bold text-sm">01</span>
+                    <h2 class="font-headline text-2xl tracking-wide uppercase">Shipping Address</h2>
+                </div>
+                <div class="p-8 bg-surface-container rounded-lg space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Full
+                                Name</label>
+                            <input
+                                class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                                placeholder="LEO KRYPTON" type="text" />
+                        </div>
+                        <div class="space-y-1">
+                            <label
+                                class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Email</label>
+                            <input
+                                class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                                placeholder="LEO@MONOLITH.TECH" type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Street
+                            Address</label>
+                        <input
+                            class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                            placeholder="2049 NEON BOULEVARD, DISTRICT 7" type="text" />
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="space-y-1">
+                            <label
+                                class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">City</label>
+                            <input
+                                class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                                placeholder="CYBER CITY" type="text" />
+                        </div>
+                        <div class="space-y-1">
+                            <label
+                                class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">State</label>
+                            <input
+                                class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                                placeholder="NEO-CA" type="text" />
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Zip
+                                Code</label>
+                            <input
+                                class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface placeholder:text-outline-variant/50"
+                                placeholder="90210-X" type="text" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 2: Delivery -->
+            <div class="group">
+                <div class="flex items-center gap-4 mb-6">
+                    <span
+                        class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center text-on-surface-variant font-bold text-sm">02</span>
+                    <h2 class="font-headline text-2xl tracking-wide uppercase">Delivery Method</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <label
+                        class="relative flex flex-col p-6 cursor-pointer bg-surface-container rounded-lg border-2 border-transparent hover:border-primary/50 transition-all group active:scale-[0.98]">
+                        <input checked="" class="sr-only" name="delivery" type="radio" />
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-headline text-lg font-bold">Orbital Express</span>
+                            <span class="font-bold text-primary">$45.00</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Guaranteed delivery within 24 hours
+                            via high-altitude drone fleet.</p>
+                        <div class="mt-4 flex gap-2">
+                            <span
+                                class="text-[10px] bg-primary/10 text-primary px-2 py-1 rounded-sm uppercase font-bold tracking-tighter">Fastest</span>
+                        </div>
+                    </label>
+                    <label
+                        class="relative flex flex-col p-6 cursor-pointer bg-surface-container rounded-lg border-2 border-transparent hover:border-secondary/50 transition-all group active:scale-[0.98]">
+                        <input class="sr-only" name="delivery" type="radio" />
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="font-headline text-lg font-bold">Standard Grid</span>
+                            <span class="font-bold text-secondary">FREE</span>
+                        </div>
+                        <p class="text-sm text-on-surface-variant leading-relaxed">Traditional ground transport.
+                            Estimated 3-5 business solar cycles.</p>
+                    </label>
+                </div>
+            </div>
+            <!-- Step 3: Payment -->
+            <div class="group">
+                <div class="flex items-center gap-4 mb-6">
+                    <span
+                        class="w-8 h-8 rounded-full bg-surface-container-high border border-outline flex items-center justify-center text-on-surface-variant font-bold text-sm">03</span>
+                    <h2 class="font-headline text-2xl tracking-wide uppercase">Payment Method</h2>
+                </div>
+                <div class="p-8 bg-surface-container rounded-lg space-y-8">
+                    <div class="flex gap-4 p-1 bg-surface-container-lowest rounded-full max-w-sm mb-4">
+                        <button
+                            class="flex-1 py-2 px-4 rounded-full bg-secondary text-on-secondary font-bold text-xs uppercase tracking-widest">Credit
+                            Card</button>
+                        <button
+                            class="flex-1 py-2 px-4 rounded-full text-on-surface-variant hover:text-on-surface font-bold text-xs uppercase tracking-widest transition-colors">PayPal</button>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="space-y-1">
+                            <label class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Card
+                                Number</label>
+                            <div class="relative">
+                                <input
+                                    class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface tracking-[0.2em]"
+                                    placeholder="0000 0000 0000 0000" type="text" />
+                                <span
+                                    class="material-symbols-outlined absolute right-2 top-3 text-on-surface-variant">credit_card</span>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="space-y-1">
+                                <label
+                                    class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">Expiry
+                                    Date</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface"
+                                    placeholder="MM/YY" type="text" />
+                            </div>
+                            <div class="space-y-1">
+                                <label
+                                    class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant">CVV</label>
+                                <input
+                                    class="w-full bg-surface-container-lowest border-b-2 border-outline focus:border-secondary focus:ring-0 transition-colors py-3 text-on-surface"
+                                    placeholder="***" type="password" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Right Column: Order Summary -->
+        <div class="lg:col-span-5">
+            <div class="sticky top-32 glass-panel p-8 rounded-xl space-y-8 border border-white/5">
+                <h3 class="font-headline text-xl tracking-widest uppercase mb-4">Order Summary</h3>
+                <!-- Items -->
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div
+                            class="w-24 h-24 bg-surface-container-high flex items-center justify-center rounded-lg overflow-hidden shrink-0">
+                            <img class="w-full h-full object-cover"
+                                data-alt="close-up of a sleek futuristic smartphone with glowing cyan edges and a titanium frame on a dark minimalist background"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBXfu8RArz5fDxWX-0SGME8txJ5XEt6goMzgU1wQY-Mf3Xj3MgTj4YEjY7FHn9hQqufZmDJYSJPT7RHCjhG_x2kZMg8qDj9_Jwr3QzBKdxt-eXsM8rE0w9a2HrYkrlwB1QKKVOiC-PFnZFKKgQPzhMWaeHAMeISBctGZZwfZT_vg7oJotTgPahIgZxDw-p52FNfIPC-micWmwRFK40eJUs7atIi9yw2XrG4cq_WYp-HpWScH8SLukwZq6uf4edQNoRNo3aSPrF2Pti" />
+                        </div>
+                        <div class="flex flex-col justify-center">
+                            <span class="text-[10px] text-secondary font-bold uppercase tracking-widest mb-1">PRO
+                                MODEL</span>
+                            <h4 class="font-headline font-bold text-lg leading-tight">NEON MONOLITH X1</h4>
+                            <p class="text-xs text-on-surface-variant mt-1 italic">Obsidian Black | 512GB</p>
+                            <span class="mt-2 font-bold text-on-surface">$1,299.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Calculations -->
+                <div class="pt-8 border-t border-outline-variant/30 space-y-4">
+                    <div class="flex justify-between text-sm">
+                        <span class="text-on-surface-variant uppercase tracking-widest">Subtotal</span>
+                        <span class="font-mono">$1,299.00</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-on-surface-variant uppercase tracking-widest">Shipping</span>
+                        <span class="font-mono">$45.00</span>
+                    </div>
+                    <div class="flex justify-between text-sm">
+                        <span class="text-on-surface-variant uppercase tracking-widest">Tax (Est.)</span>
+                        <span class="font-mono">$103.92</span>
+                    </div>
+                    <div class="flex justify-between pt-6 border-t border-white/10">
+                        <span class="font-headline text-xl font-bold uppercase tracking-tighter">Total</span>
+                        <span class="font-headline text-2xl font-black text-primary">$1,447.92</span>
+                    </div>
+                </div>
+                <!-- Action -->
+                <div class="pt-4 space-y-4">
+                    <button
+                        class="w-full py-5 px-8 rounded-full bg-gradient-to-r from-primary to-primary-dim text-on-primary font-headline font-black text-lg uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(0,222,236,0.3)] hover:scale-[1.02] active:scale-95 transition-all glow-cyan">
+                        Place Order
+                    </button>
+                    <p
+                        class="text-[10px] text-center text-on-surface-variant uppercase tracking-widest opacity-60 flex items-center justify-center gap-2">
+                        <span class="material-symbols-outlined text-[12px]">lock</span> Secure end-to-end encrypted
+                        transaction
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer (JSON Managed) -->
+    <footer
+        class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+        <div>
+            <div class="text-lg font-black text-slate-200 mb-4">NEON MONOLITH</div>
+            <p class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 max-w-xs leading-relaxed">
+                Precision instruments for the digital frontier. Our technology is engineered for those who demand the
+                absolute.
+            </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+            <div class="flex flex-col gap-3">
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Terms of Service</a>
+            </div>
+            <div class="flex flex-col gap-3">
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Compliance</a>
+                <a class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-colors"
+                    href="#">Sustainability</a>
+            </div>
+        </div>
+        <div class="md:col-span-2 pt-8 mt-8 border-t border-slate-800">
+            <p class="font-['Inter'] uppercase tracking-widest text-[10px] text-slate-500">© 2024 NEON MONOLITH.
+                PRECISION INSTRUMENTS.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
