@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#00eefc",
+              "tertiary-fixed-dim": "#ccd7ef",
+              "tertiary-dim": "#ccd7ef",
+              "on-secondary": "#290067",
+              "on-surface-variant": "#a3aac4",
+              "tertiary-fixed": "#dae6fe",
+              "on-secondary-container": "#f8f1ff",
+              "error-container": "#9f0519",
+              "on-primary-fixed-variant": "#005e64",
+              "primary": "#8ff5ff",
+              "inverse-surface": "#faf8ff",
+              "secondary": "#ac89ff",
+              "secondary-dim": "#874cff",
+              "surface-dim": "#060e20",
+              "background": "#060e20",
+              "tertiary": "#f0f3ff",
+              "surface-container-highest": "#192540",
+              "surface-variant": "#192540",
+              "on-tertiary": "#515c70",
+              "surface-tint": "#8ff5ff",
+              "secondary-fixed": "#dac9ff",
+              "on-primary": "#005d63",
+              "on-primary-fixed": "#003f43",
+              "on-primary-container": "#005359",
+              "error": "#ff716c",
+              "surface-bright": "#1f2b49",
+              "on-background": "#dee5ff",
+              "on-error-container": "#ffa8a3",
+              "primary-dim": "#00deec",
+              "on-secondary-fixed-variant": "#6300e2",
+              "on-error": "#490006",
+              "on-tertiary-fixed-variant": "#535e72",
+              "surface-container-high": "#141f38",
+              "secondary-container": "#7000ff",
+              "surface-container-lowest": "#000000",
+              "outline": "#6d758c",
+              "surface-container-low": "#091328",
+              "error-dim": "#d7383b",
+              "surface-container": "#0f1930",
+              "on-secondary-fixed": "#41009a",
+              "on-tertiary-fixed": "#374155",
+              "tertiary-container": "#dae6fe",
+              "inverse-primary": "#006a71",
+              "secondary-fixed-dim": "#ceb9ff",
+              "on-tertiary-container": "#495468",
+              "on-surface": "#dee5ff",
+              "surface": "#060e20",
+              "inverse-on-surface": "#4d556b",
+              "outline-variant": "#40485d",
+              "primary-fixed-dim": "#00deec",
+              "primary-fixed": "#00eefc"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glow-cyan:hover {
+        box-shadow: 0 0 15px rgba(143, 245, 255, 0.4);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary/30">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+<div class="text-2xl font-bold tracking-tighter text-cyan-400 font-headline">
+            NEON_MONOLITH
+        </div>
+<div class="hidden md:flex gap-12 items-center font-headline tracking-tight">
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 transition-all duration-300" href="#">Catalog</a>
+<a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">New Arrivals</a>
+<a class="text-slate-400 hover:text-cyan-200 transition-all duration-300" href="#">Support</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-cyan-400 transition-all duration-300 hover:scale-95">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="text-cyan-400 transition-all duration-300 hover:scale-95">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-12 max-w-[1600px] mx-auto grid grid-cols-12 gap-12">
+<!-- Sidebar Filters -->
+<aside class="col-span-12 md:col-span-3 space-y-12">
+<div>
+<h2 class="font-headline text-2xl font-bold tracking-tight mb-8 text-primary uppercase">Filters</h2>
+<div class="space-y-10">
+<!-- Brand Section -->
+<section>
+<h3 class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">Brand</h3>
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Apple</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Samsung</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-4 h-4 rounded bg-surface-container-lowest border-outline focus:ring-secondary text-secondary" type="checkbox"/>
+<span class="font-body text-sm text-on-surface-variant group-hover:text-on-surface transition-colors">Google</span>
+</label>
+</div>
+</section>
+<!-- Price Range -->
+<section>
+<h3 class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full accent-primary bg-surface-container-high rounded-full h-1 appearance-none cursor-pointer" type="range"/>
+<div class="flex justify-between text-[10px] font-black font-headline text-outline">
+<span>$0</span>
+<span>$2500+</span>
+</div>
+</div>
+</section>
+<!-- Storage -->
+<section>
+<h3 class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">Storage Capacity</h3>
+<div class="grid grid-cols-2 gap-2">
+<button class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">128GB</button>
+<button class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">256GB</button>
+<button class="px-4 py-2 bg-surface-container-high text-[10px] font-black uppercase tracking-tighter hover:bg-primary hover:text-on-primary transition-all">512GB</button>
+<button class="px-4 py-2 border border-primary/30 text-[10px] font-black uppercase tracking-tighter text-primary hover:bg-primary hover:text-on-primary transition-all">1TB</button>
+</div>
+</section>
+<!-- Colors -->
+<section>
+<h3 class="font-headline text-xs font-black tracking-widest text-on-surface-variant uppercase mb-4">Color Palette</h3>
+<div class="flex gap-3">
+<button class="w-6 h-6 rounded-full bg-slate-900 border border-white/20" title="Space Gray"></button>
+<button class="w-6 h-6 rounded-full bg-zinc-200 border border-black/10" title="Silver"></button>
+<button class="w-6 h-6 rounded-full bg-indigo-900 border border-white/10" title="Deep Sea"></button>
+<button class="w-6 h-6 rounded-full bg-rose-200 border border-black/10" title="Titanium Gold"></button>
+</div>
+</section>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="col-span-12 md:col-span-9">
+<header class="flex justify-between items-end mb-16">
+<div>
+<span class="font-headline text-xs font-black tracking-[0.3em] text-secondary uppercase">Precision Catalog</span>
+<h1 class="text-5xl font-headline font-bold tracking-tighter text-on-surface mt-2">Available Instruments</h1>
+</div>
+<div class="text-right">
+<span class="font-headline text-[10px] font-black text-outline uppercase tracking-widest">Showing 8 of 42</span>
+</div>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-y-24">
+<!-- Product Card 1 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Modern sleek black smartphone with reflective glass screen floating in a dark studio setting with neon cyan backlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMOSSusLtWfkksn_Ro0SwBxNYYBu71KrvnipTdeoyU2OTl0RE8VaQUI69DY3u5EwV_tbGhUY_178eUPVsGj5jtx-L96eQ3OiRsk2-TzVPoRGuFqpdYzxCAyr5m0WHARzdrGBKC2aefhhQDHshHcUKkmknT_1VdWjc64j6hGDkeVD6a7tBX8lXUIqZP9unaoi3ne5v0tt6zCQUS9NeOTF13OWGgOMvOX3CedwmWMD5U8apyYrMtoOdl337tpdJN8uWnidGqm4FbgtlR"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-primary transition-colors">iPhone 15 Pro Max</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Titanium construction with advanced triple-lens optical array.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$1,199.00</span>
+<button class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105 active:scale-95">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Silver flagship smartphone showing camera modules, elegant metallic finish with soft ambient purple lighting effects" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3flYpDv1HERcrdiXbDhD4JgKhb7SOsKzgW0f4gi6QJzED0NxXCpHi7XqbZwXLoe0Nk0ndDAEOp5RjO8TxZFxybBq-iZUeDYwzd69N9nN4IiQe4gyQ5rKiTd_l_mFXoExQ88zi0hhENKsqOXQncASO5Car-m2pJYF38kcIfPzS0hKaRjxWANjynlwZEqdGZpbYLbzcMZacxQizLEgToszHg0-pMHYFr_qcglA81Io5ZDOdevUQ5EJMHEmSuclX-ruPutE4Y4B3gfLj"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-secondary transition-colors">Galaxy S24 Ultra</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Integrated AI processing with 200MP main sensor precision.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$1,299.00</span>
+<button class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Professional grade smartphone with clean industrial design, matte black finish against a dark navy background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2QPl2nVAGCHY1yrIaLiqSMfWULjOFepooZOAiyxLlN6ETRQVdTZYUNE2hhr2z4KE_Edc8r-pLy1UPrYBuAT-gRypB808QpQ-rllMOSrdeOO4SbVf45wt615NMKDu7CC-fx7VwMdG1yK5zhsSSqFgsbKAZDrbMXmWyLYJtEoH1yvCHu9QrAlf-N0hZSIoUgFL7u0WeVLOPmW_G8uIn_SiZ0ezxREys6ku5wCG_Q-kaO8OlMkLPrd0yS3e51NseorcNCxASj8KD5Q1g"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Google</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1 group-hover:text-primary transition-colors">Pixel 8 Pro</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Neural network imaging with Tensor G3 architecture.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$999.00</span>
+<button class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Luxury gold smartphone resting on dark slate with soft moody lighting and subtle golden highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW0vgPAeCcIhq_3zrC83EzR_a8-NT_jyYH1gbS7Avx3ALy6qkcurriPX4EJ5C9i6WusWhOwpb3PXF5gd138h430AYJ4tDh9jMRgNSxnPa0AVts5hym4ONEH1cdNJCyJh9ppL30y9fS8ARQYStkZlQEYwR7lccQrwC0PcLEvKWmVmHpP7EBoa_IdWtPJvaVO9jYMCUJTnegEJmveQtNmdj5I32NpN3bdVmmYVKjtpHBU2WfHHPR2Az_83x56fTGjDLfif3e_4NrLz8Y"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1">iPhone 15</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Dynamic Island interface with A16 Bionic core.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$799.00</span>
+<button class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Slim blue smartphone with multiple lenses, reflecting deep blue light in a high-tech dark environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKEz2vAnDRdFR5ZjH3Vz4JCkyfXUIqvoIl-_iwWWk2-IeOrBm9Vt188AnFT3ya3BWGGN4Ijzq0BlI6maS7v--mYJ1hQaN_wUZvMCYStPhSea7AG31f477Yt4X0D-Xa5GUO8tZGjavM4dM8zPPRXsrz5sClBlS3Vs2YSeqizA46YsQ9EL4E-k3uD4arKcGun_zis1QhTlRt4AerxuWVajvo1rxfM4f77CzMf7QU4p_3YhIqO0rM1mfOGIiQAYoSp8bG4zicLnVkc2zl"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Galaxy Z Fold5</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Expansive folding AMOLED workspace for maximum efficiency.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$1,799.00</span>
+<button class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Detailed view of a smartphone back with refined texture and camera array, dramatic low-key studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw1LyOarRwIius-RrmvS0AiOnaCx4Isd2w9vUDW4sEv9_WiZP5Aj5MjBTZXaay1p7HqNjUb-ahzq0AOKCS_eDvu9LjhmSqy0No0pwvJ337D4_bHqE_cMAg8ySDFoDDet5G9XU450I9HKfhPAroG-oXS_fVQQIahEXtYMHi0cgkAKZB9Jndmv74qSrSQYuSljY5m3s81gMF3IpydCWXRIye4YIHlSOGSckKnldtoDptLve6A90Z7LaZIAIccQStWlBC7j1xffYhsgT6"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Google</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Pixel Fold</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">The thinnest foldable with Google's most powerful camera.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$1,799.00</span>
+<button class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 7 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Futuristic lavender smartphone with sleek curves and glossy finish, soft ethereal purple glows surrounding it" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuX_a49eVXkgGdSp224ZeIzHC3iF3TXJ8ARssYbT00Tcn19Y2YJPPtUhqWx-QKUN29NLjY8XZHhWF1qUYmkYOi9OJlqpChvRYJfv4Towq8VGVAOtMAM9_GFUkkjsrQN7QqxDUC8U6V_Id8NrGDelGgQvSyEq5pFDKuPBq0xwU4w3v97fZtO1jdXpNYmGWtX7u7HTEIlKv5FpDHsx6K3k3JbAmiV_N9uUMWoywQ9-jHSVan0Uy_reaGtIR6DCMTX9zIT8_frNpVCc4e"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-secondary uppercase">Samsung</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1">Galaxy S24+</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Perfect balance of power and ergonomic design.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$999.00</span>
+<button class="px-6 py-2 bg-gradient-to-r from-primary to-primary-dim text-on-primary text-xs font-black uppercase tracking-tighter transition-all hover:scale-105">View Details</button>
+</div>
+</div>
+</article>
+<!-- Product Card 8 -->
+<article class="relative group bg-surface-container-high p-8 transition-all duration-500 hover:translate-y-[-8px]">
+<div class="absolute -top-12 left-4 right-4 h-64 flex items-center justify-center pointer-events-none group-hover:scale-110 transition-transform duration-500">
+<img alt="Premium smartphone" class="h-full object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.5)]" data-alt="Matte white smartphone with minimalist aesthetic, clean high-tech photography with bright accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEcZ0hhB39YeYIQhmXueD3c9CLntwE-GG_vjXf8NsJMjnIBbF2uWgrxIwSqoi-WYImFsD6xlFoR1Lg30wkyAVePLDJjZDbOWJPy3tletVDQYXKRs7epTeIPEDcoB_RIkyjEgviN4-X57v_CgAc0-WSdkTZofIW-EEtaI5PLSgKzzO7kyxmdjCVne3iLUGFv2P0DgQnmZFvloKGE0zrlqVCu5RF2sp503XNpCBQsSaVLG6kgO3LajfZ6o7wIyMiLIfUpu9w-8UCM792"/>
+</div>
+<div class="mt-48">
+<span class="text-[10px] font-black font-headline tracking-[0.2em] text-primary uppercase">Apple</span>
+<h3 class="text-2xl font-headline font-bold text-on-surface mt-1">iPhone 15 Plus</h3>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Expansive 6.7-inch Super Retina XDR display.</p>
+<div class="flex justify-between items-center mt-6">
+<span class="text-xl font-headline font-bold text-on-surface">$899.00</span>
+<button class="px-6 py-2 border border-primary/30 text-primary text-xs font-black uppercase tracking-tighter transition-all hover:bg-primary/10">View Details</button>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-24 flex flex-col items-center gap-6">
+<button class="group flex items-center gap-4 px-12 py-5 bg-surface-container-highest border border-white/10 hover:border-primary/50 transition-all duration-300">
+<span class="font-headline text-xs font-black tracking-widest uppercase">Load More Instruments</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-y-1 transition-transform">expand_more</span>
+</button>
+<div class="flex gap-4">
+<button class="w-10 h-10 flex items-center justify-center bg-primary text-on-primary font-bold text-xs">1</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">2</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">3</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">...</button>
+<button class="w-10 h-10 flex items-center justify-center hover:bg-surface-container-high transition-colors font-bold text-xs text-outline">6</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+<div class="space-y-4">
+<div class="text-lg font-black text-slate-200 font-headline uppercase tracking-tighter">NEON MONOLITH</div>
+<p class="font-headline text-[10px] uppercase tracking-widest text-slate-500">© 2024 NEON MONOLITH. PRECISION INSTRUMENTS.</p>
+</div>
+<div class="flex flex-wrap gap-8 md:justify-end">
+<a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100" href="#">Compliance</a>
+<a class="font-headline uppercase tracking-widest text-[10px] text-slate-500 hover:text-purple-400 transition-all duration-300 opacity-80 hover:opacity-100" href="#">Sustainability</a>
+</div>
+</footer>
+</body></html>

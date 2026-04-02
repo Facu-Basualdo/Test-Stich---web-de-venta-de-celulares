@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#00eefc",
+                        "tertiary-fixed-dim": "#ccd7ef",
+                        "tertiary-dim": "#ccd7ef",
+                        "on-secondary": "#290067",
+                        "on-surface-variant": "#a3aac4",
+                        "tertiary-fixed": "#dae6fe",
+                        "on-secondary-container": "#f8f1ff",
+                        "error-container": "#9f0519",
+                        "on-primary-fixed-variant": "#005e64",
+                        "primary": "#8ff5ff",
+                        "inverse-surface": "#faf8ff",
+                        "secondary": "#ac89ff",
+                        "secondary-dim": "#874cff",
+                        "surface-dim": "#060e20",
+                        "background": "#060e20",
+                        "tertiary": "#f0f3ff",
+                        "surface-container-highest": "#192540",
+                        "surface-variant": "#192540",
+                        "on-tertiary": "#515c70",
+                        "surface-tint": "#8ff5ff",
+                        "secondary-fixed": "#dac9ff",
+                        "on-primary": "#005d63",
+                        "on-primary-fixed": "#003f43",
+                        "on-primary-container": "#005359",
+                        "error": "#ff716c",
+                        "surface-bright": "#1f2b49",
+                        "on-background": "#dee5ff",
+                        "on-error-container": "#ffa8a3",
+                        "primary-dim": "#00deec",
+                        "on-secondary-fixed-variant": "#6300e2",
+                        "on-error": "#490006",
+                        "on-tertiary-fixed-variant": "#535e72",
+                        "surface-container-high": "#141f38",
+                        "secondary-container": "#7000ff",
+                        "surface-container-lowest": "#000000",
+                        "outline": "#6d758c",
+                        "surface-container-low": "#091328",
+                        "error-dim": "#d7383b",
+                        "surface-container": "#0f1930",
+                        "on-secondary-fixed": "#41009a",
+                        "on-tertiary-fixed": "#374155",
+                        "tertiary-container": "#dae6fe",
+                        "inverse-primary": "#006a71",
+                        "secondary-fixed-dim": "#ceb9ff",
+                        "on-tertiary-container": "#495468",
+                        "on-surface": "#dee5ff",
+                        "surface": "#060e20",
+                        "inverse-on-surface": "#4d556b",
+                        "outline-variant": "#40485d",
+                        "primary-fixed-dim": "#00deec",
+                        "primary-fixed": "#00eefc"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glow-cyan:hover {
+            box-shadow: 0 0 20px rgba(143, 245, 255, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .spec-grid-masonry {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar from JSON -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-12 py-4 bg-cyan-950/60 backdrop-blur-xl border-b border-white/5 shadow-[0_0_20px_rgba(0,240,255,0.1)]">
+<div class="text-2xl font-bold tracking-tighter text-cyan-400 font-['Space_Grotesk']">NEON_MONOLITH</div>
+<nav class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+<a class="text-cyan-400 border-b-2 border-cyan-400 pb-1 transition-all duration-300 hover:glow-cyan" href="#">Catalog</a>
+<a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan" href="#">New Arrivals</a>
+<a class="text-slate-400 hover:text-cyan-200 transition-all duration-300 hover:glow-cyan" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-6">
+<div class="hidden lg:block relative">
+<input class="bg-surface-container-lowest border-0 border-b-2 border-outline focus:border-secondary focus:ring-0 text-xs tracking-widest px-4 py-2 w-48 transition-all" placeholder="SEARCH SYSTEM" type="text"/>
+</div>
+<button class="text-cyan-400 scale-95 duration-150 hover:glow-cyan">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="text-cyan-400 scale-95 duration-150 hover:glow-cyan">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-32 px-4 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Product Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+<!-- Left: Gallery -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="relative aspect-[4/5] bg-surface-container overflow-hidden rounded-xl group">
+<img alt="Neon Monolith flagship device" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Sleek futuristic smartphone with iridescent glass back leaning against a dark obsidian surface with cyan ambient glow highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALwEZvui4rHpFa6Ub40jY0WXu8KzPbHX-yzvH6OC6GU_SzmYgp2MwpDV1bo5kNso4e8lh0OgPzIEtTlvY6qqU9MFVoQwHKwFJ2XMR8fokO_HDZs7f1YDzFyoJUO2-FQ0UmxSX3PL1sXzu8pd1VsraUFMbWqPQXzxZxCtClEy6r39TiDH-MWPMVE37XfJbJlr3mNxhU2JWJna8uygeRC53w6YzZ-PMrLWrBpXlcNK8WcjYn-Hj6OMxby8AgJ0QvTdbbxS6hNt5uz1eG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim/80 to-transparent pointer-events-none"></div>
+<div class="absolute bottom-8 left-8">
+<span class="bg-primary/20 backdrop-blur-md border border-primary/30 text-primary px-3 py-1 text-[10px] uppercase tracking-[0.2em] font-bold">Titanium Core</span>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<button class="aspect-square bg-surface-container-high rounded border-2 border-primary overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up of a smartphone camera lens array with purple lens reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIt72bSacqMITkM4mPXuzDvV6ZedDIyTKN5jjvR5kH_J0LoIOBG5ZyByiFOpfhTR813mRE7vjTGhfSrtdNsB6TUXRQj5MS9Fs7k2tehz6kS1VO4T7fOz_NbyxCX9zIzN3cJEMhqnjxRWgmUZisSL6mm1h53aGKS8b2_J0ng2GRvXbJ7goHB0CzV8ZQmzxN7Ecsc2wlRjnBEUwHqgygBZTVUr3pqi9wIxqer4nqfDCt9UhgbXu-RbTQJ7qBfyMHiUW381DuFX536RR3"/>
+</button>
+<button class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Side profile of a thin metallic smartphone showing precision volume buttons and antennae lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZJChjGe-nRZQU6YOmaKM2YDRhr4GE8U7woDg5cB8Ahex1IjZPEVz45kLMbieSdxFE3kqZC6UDwo8vw_WkRg4g144Cr-7uqL1vU4bBNyI1YzYkBYaWRolDWeyAfSi3eOYgNL1soVkXq5VXxdnyB9iZ8-hLIALlC9lvDAqCWH7wWM5PyZERILFPY6nVpK82Gy-WIGBcHPGSlfGAYZR4xzuIY5Fv9hYRFMZf6HInhzQ98JrG3AsAeI0-baY88E476LINKaIJjvOs327B"/>
+</button>
+<button class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Smartphone screen glowing with a vibrant abstract purple and cyan digital wallpaper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAKzxD-LuA8ZS0K2hfNV_FHiHrE4dpXfTdO4-mVQQoiE_862ADOy6DcFq7_8V68mUoTAzUu3uV-94kPx749flY8WHUtkEHfCrMISpqikbfhzdZxODtidpENRU_WSF9P4MKGiihjQKjlW4dZ79Yh_7gCJg8aDuEmADJUKNSM1t3dA7GDBj8QwwA6qI_qliKblGr78R3RYTPuHlz513Dyj16Pj29nH7Qf3cgfsSzeVUecHyRHvsVyU5PRdxzfJ_sVCo1-hV3pInFlLSq"/>
+</button>
+<button class="aspect-square bg-surface-container-high rounded border-2 border-transparent hover:border-outline-variant transition-all overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Bottom view of a smartphone showing a usb-c port and precision machined speaker grilles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRgVWguMrbNCjJNWAlg232Gw9yDHrFnj8IPDYBDVntWcOqS1dAyaOj5gYAD5qH-ecCKxaiPF7Y_Wsk6JoOh3zTwBWe3HnhBCDDfBPeL814qIxDeagbHuPYozt5ztLusZ54LThy4dckmabqVKn6JGAiHRiuPvRuBS33En2nZPOYDJj3UiLDW5OO3wzkVHtBLGWj5t8bJ_OnrgpVLzPB8RoQoqXoNjiusLgoDm92IzW20EyldUc-gucQCMwctgnsR7S1foIZAREr2LFK"/>
+</button>
+</div>
+</div>
+<!-- Right: Configurator -->
+<div class="lg:col-span-5 flex flex-col">
+<div class="mb-2">
+<span class="text-secondary font-label text-xs tracking-[0.3em] uppercase">Series X-1</span>
+</div>
+<h1 class="font-headline text-5xl font-bold tracking-tighter text-on-surface mb-4">NEON_ULTRA_M1</h1>
+<div class="flex items-center gap-4 mb-8">
+<div class="flex items-center text-primary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm">star_half</span>
+</div>
+<span class="text-on-surface-variant text-xs tracking-widest font-label uppercase">4.8 (2,400 Nodes)</span>
+</div>
+<div class="text-4xl font-headline font-light tracking-tight text-on-surface mb-12">
+                    $1,299.00 <span class="text-sm text-on-surface-variant font-body">/ UNLOCKED</span>
+</div>
+<!-- Color Selector -->
+<div class="mb-10">
+<label class="block text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant mb-4">Chassis Finish</label>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-[#0a0a0c] border-2 border-primary ring-offset-4 ring-offset-surface ring-1 ring-primary p-1">
+<div class="w-full h-full rounded-full bg-surface-dim"></div>
+</button>
+<button class="w-10 h-10 rounded-full bg-[#1e2a44] border-2 border-transparent hover:border-outline-variant p-1">
+<div class="w-full h-full rounded-full bg-[#1e2a44]"></div>
+</button>
+<button class="w-10 h-10 rounded-full bg-[#3d1a4d] border-2 border-transparent hover:border-outline-variant p-1">
+<div class="w-full h-full rounded-full bg-[#3d1a4d]"></div>
+</button>
+</div>
+</div>
+<!-- Storage Selector -->
+<div class="mb-12">
+<label class="block text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant mb-4">Neural Buffer Capacity</label>
+<div class="grid grid-cols-3 gap-3">
+<button class="py-4 border-2 border-primary text-primary font-headline font-bold text-sm bg-primary/5">256GB</button>
+<button class="py-4 border-2 border-outline-variant text-on-surface-variant font-headline font-medium text-sm hover:border-outline transition-colors">512GB</button>
+<button class="py-4 border-2 border-outline-variant text-on-surface-variant font-headline font-medium text-sm hover:border-outline transition-colors">1TB</button>
+</div>
+</div>
+<!-- CTA -->
+<div class="mt-auto flex flex-col gap-4">
+<button class="w-full py-6 bg-gradient-to-r from-primary to-primary-dim text-on-primary font-headline font-black uppercase tracking-[0.2em] rounded-full shadow-[0_0_30px_rgba(0,240,255,0.2)] hover:shadow-[0_0_40px_rgba(0,240,255,0.4)] transition-all active:scale-95">
+                        Initialize Purchase
+                    </button>
+<button class="w-full py-4 border border-primary/30 text-primary font-label text-xs uppercase tracking-widest rounded-full hover:bg-primary/5 transition-colors">
+                        Add to Watchlist
+                    </button>
+</div>
+<div class="mt-8 flex items-center gap-6 text-[10px] tracking-widest text-on-surface-variant uppercase">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+                        Priority Drone Delivery
+                    </div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+                        2YR Quantum Warranty
+                    </div>
+</div>
+</div>
+</section>
+<!-- Tabbed Information Section -->
+<section class="py-24">
+<div class="flex gap-12 border-b border-outline-variant/30 mb-16">
+<button class="pb-6 border-b-2 border-secondary text-secondary font-headline font-bold tracking-widest text-sm uppercase">Specifications</button>
+<button class="pb-6 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-headline font-bold tracking-widest text-sm uppercase transition-colors">Customer Reviews</button>
+<button class="pb-6 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-headline font-bold tracking-widest text-sm uppercase transition-colors">Environmental Impact</button>
+</div>
+<!-- Specs Grid (Asymmetric/Masonry feel) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Processor -->
+<div class="md:col-span-2 bg-surface-container p-10 rounded-xl flex flex-col justify-between group hover:bg-surface-bright transition-colors border border-outline-variant/10">
+<div>
+<div class="text-primary-container mb-6">
+<span class="material-symbols-outlined text-4xl">memory</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">A18 Bionic Quantum</h3>
+<p class="text-on-surface-variant leading-relaxed max-w-md">3nm architecture featuring 12-core neural engine. Designed for real-time spatial computing and high-fidelity rendering.</p>
+</div>
+<div class="mt-12 flex gap-4">
+<span class="bg-surface-container-high px-4 py-2 rounded-sm text-[10px] font-bold tracking-widest text-primary uppercase">3.8GHz Peak</span>
+<span class="bg-surface-container-high px-4 py-2 rounded-sm text-[10px] font-bold tracking-widest text-primary uppercase">Hyper-Threaded</span>
+</div>
+</div>
+<!-- RAM -->
+<div class="bg-surface-container-high p-10 rounded-xl flex flex-col justify-center items-center text-center border border-outline-variant/10">
+<span class="text-[10px] uppercase tracking-[0.4em] text-on-surface-variant mb-6">Memory Matrix</span>
+<div class="text-6xl font-headline font-black text-secondary mb-2">16GB</div>
+<div class="text-xs font-label text-on-surface-variant">LPDDR5X HYPER-STREAM</div>
+</div>
+<!-- Camera -->
+<div class="bg-surface-container p-10 rounded-xl border border-outline-variant/10">
+<div class="text-primary-container mb-6">
+<span class="material-symbols-outlined text-4xl">photo_camera</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-4">Spectral Optics</h3>
+<ul class="space-y-4">
+<li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+<span class="text-xs text-on-surface-variant uppercase font-label">Main Array</span>
+<span class="text-sm font-headline font-bold">108MP F/1.4</span>
+</li>
+<li class="flex justify-between items-center border-b border-outline-variant/20 pb-2">
+<span class="text-xs text-on-surface-variant uppercase font-label">Ultra-Wide</span>
+<span class="text-sm font-headline font-bold">48MP 120°</span>
+</li>
+<li class="flex justify-between items-center">
+<span class="text-xs text-on-surface-variant uppercase font-label">Optical Zoom</span>
+<span class="text-sm font-headline font-bold">10X Liquid Lens</span>
+</li>
+</ul>
+</div>
+<!-- Battery -->
+<div class="md:col-span-2 bg-surface-container-high p-10 rounded-xl border border-outline-variant/10 overflow-hidden relative">
+<div class="relative z-10">
+<div class="text-primary-container mb-6">
+<span class="material-symbols-outlined text-4xl">battery_charging_full</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">Graphene Core</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">5,500mAh high-density cell with 120W Warp Charge. Reach 80% capacity in 14 minutes.</p>
+<div class="w-full bg-surface-dim h-1 rounded-full overflow-hidden">
+<div class="bg-primary w-4/5 h-full shadow-[0_0_10px_rgba(143,245,255,1)]"></div>
+</div>
+</div>
+<!-- Aesthetic Gradient Ornament -->
+<div class="absolute -right-20 -bottom-20 w-64 h-64 bg-secondary/10 blur-[80px] rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Customer Review Teaser (Bento-ish) -->
+<section class="pb-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline text-3xl font-bold tracking-tight mb-2">FIELD REPORTS</h2>
+<p class="text-on-surface-variant font-label text-xs tracking-widest uppercase">Validated User Insights</p>
+</div>
+<button class="text-primary text-xs font-bold tracking-widest uppercase border-b border-primary/40 pb-1">View All 2,400 Reviews</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"The build quality is unlike anything I've held. The titanium frame feels solid yet surprisingly light. The screen latency is effectively zero."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">JD</div>
+<div>
+<div class="text-xs font-bold uppercase tracking-wider">Julian D.</div>
+<div class="text-[10px] text-on-surface-variant uppercase">Verified Operative</div>
+</div>
+</div>
+</div>
+<div class="p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"Coming from the previous gen, the camera sensor upgrade is massive. Night shots look like professional studio photography. Absolute powerhouse."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">AM</div>
+<div>
+<div class="text-xs font-bold uppercase tracking-wider">Aria M.</div>
+<div class="text-[10px] text-on-surface-variant uppercase">Verified Creative</div>
+</div>
+</div>
+</div>
+<div class="hidden lg:block p-8 bg-surface-container-high border border-outline-variant/10 rounded-xl">
+<div class="flex items-center gap-1 text-primary mb-4">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"The Haptic feedback is the best in the industry. It makes the digital interface feel physical. Warp charging is a life-saver."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-bright flex items-center justify-center text-xs font-bold text-secondary">KL</div>
+<div>
+<div class="text-xs font-bold uppercase tracking-wider">Kael L.</div>
+<div class="text-[10px] text-on-surface-variant uppercase">Beta Participant</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="w-full py-16 px-12 grid grid-cols-1 md:grid-cols-2 gap-8 bg-slate-950 border-t border-slate-800 mt-24">
+<div class="flex flex-col gap-6">
+<div class="text-lg font-black text-slate-200 font-headline uppercase tracking-widest">NEON MONOLITH</div>
+<p class="text-slate-500 font-['Inter'] uppercase tracking-widest text-[10px] max-w-sm leading-relaxed">
+                ENGINEERING THE FUTURE OF MOBILE ARCHITECTURE. PRECISION INSTRUMENTS FOR THE DIGITAL AGE.
+            </p>
+<div class="text-slate-500 font-['Inter'] uppercase tracking-widest text-[10px]">
+                © 2024 NEON MONOLITH. PRECISION INSTRUMENTS.
+            </div>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-4 md:justify-end items-start">
+<a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors" href="#">Compliance</a>
+<a class="text-slate-500 hover:text-purple-400 font-['Inter'] uppercase tracking-widest text-[10px] transition-colors" href="#">Sustainability</a>
+</div>
+</footer>
+</body></html>
